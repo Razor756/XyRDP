@@ -1,36 +1,26 @@
 {
-  "active": false,
-  "hostname": "rdpfree-5",
+  "active": true,
+  "hostname": "rdpfree-6",
   "os": "Microsoft Windows Server 2025 Datacenter",
   "os_build": "10.0.26100",
   "os_style": "Native Windows",
   "hardware": {
-    "ram_gb": 16.0,
     "disk_free_gb": 26.2,
-    "cpu_threads": 4
+    "cpu_threads": 4,
+    "ram_gb": 16.0
   },
   "rdp_port": 3389,
   "rdp_user": "ryadmin",
   "rdp_listen": ":::3389 (svchost) | 0.0.0.0:3389 (svchost) + handshake ok via 127.0.0.1",
   "rdp_denyts": true,
-  "started_at": "2026-12-02T14:04:32Z",
-  "expires_at": "2026-12-02T19:59:32Z",
+  "started_at": "2026-12-02T14:05:46Z",
+  "expires_at": "2026-12-02T20:00:46Z",
   "duration_menit": 355,
-  "run_id": "46892981826",
-  "run_attempt": "2",
-  "run_number": "5",
-  "run_url": "https://github.com/Razor756/XyRDP/actions/runs/46892981826",
+  "run_id": "46898613598",
+  "run_attempt": "1",
+  "run_number": "6",
+  "run_url": "https://github.com/Razor756/XyRDP/actions/runs/46898613598",
   "mode": "bersih+win10",
-  "akses": {
-    "mode": "tailscale",
-    "tailscale": {
-      "status": "pending",
-      "ip": "",
-      "magicdns": "",
-      "hostname": "",
-      "funnel_addr": ""
-    }
-  },
   "xydesk": {
     "host": "ok",
     "denyts": "ok",
@@ -48,5 +38,20 @@
     "akses": "(menyusul)",
     "note": "Host siap dipakai klien XyDesk Remote mode Koneksi RDP (Host+Port tunnel). Kunci WinStations\\RDP-Tcp sengaja TIDAK ditulis supaya listener 3389 tidak mati di runner GitHub."
   },
-  "stopped_at": "2026-12-02T14:04:42Z"
+  "akses": {
+    "mode": "tailscale",
+    "tailscale": {
+      "note": "HP/PC harus login Tailscale pada tailnet yang sama. TCP 3389 harus diizinkan ACL.",
+      "hostname": "rdpfree-6",
+      "ip": "100.100.223.11",
+      "magicdns": "rdpfree-6.tail5f51cf.ts.net.",
+      "status": "ok"
+    }
+  },
+  "media": {
+    "microphone": "rdp_capture_enabled",
+    "audio_output": "rdp_playback_enabled",
+    "verification": "Login ulang, aktifkan mic di XyDesk dan izinkan Android. Uji Windows Settings > Sound > Input; kebijakan aktif bukan bukti capture end-to-end.",
+    "wallpaper": "xyverse_configured_for_user_logon"
+  }
 }
